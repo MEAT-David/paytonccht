@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", ui-serif, Georgia, serif;
+
+  --color-bg: #f3efe6;
+  --color-surface: #fffdf8;
+  --color-ink: #1b242c;
+  --color-muted: #5e6a72;
+  --color-line: #e3dcd0;
+  --color-primary: #0e6b68;
+  --color-primary-ink: #f3fffd;
+  --color-accent: #b85a2a;
+  --color-accent-ink: #fff8f3;
+  --color-accent-soft: #f8efe6;
+  --color-primary-soft: #e5f3f2;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 20px;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.coin-scene {
+  width: 7.5rem;
+  height: 7.5rem;
+  perspective: 900px;
+}
+
+.coin {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.coin-spin {
+  transition: transform 1.15s cubic-bezier(0.16, 0.72, 0.18, 1);
+}
+
+.coin-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 0.45rem solid var(--color-accent);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: inset 0 0 0 0.2rem var(--color-accent-soft);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.coin-face-tails {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coin-spin {
+    transition: none;
+  }
+
+  .pop-correct,
+  .shake-wrong {
+    animation: none;
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0.985);
+  }
+  45% {
+    transform: scale(1.015);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes shake-x {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  30% {
+    transform: translateX(-5px);
+  }
+  70% {
+    transform: translateX(5px);
+  }
+}
+
+.pop-correct {
+  animation: pop-in 0.32s ease;
+}
+
+.shake-wrong {
+  animation: shake-x 0.28s ease;
+}

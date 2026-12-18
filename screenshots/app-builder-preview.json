@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "CCHT Mastery",
+      "hasCanvas": false,
+      "bodyTextLen": 29,
+      "bodyTextHash": "61158fc3531afa0a783b01bcb2aecc27bca2a7c2a4d796e1f7b3550fc6e32206",
+      "bodyTextPrefix": "PAYTON’S TRAINER CCHT Mastery",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "CCHT Mastery",
+      "hasCanvas": false,
+      "bodyTextLen": 29,
+      "bodyTextHash": "61158fc3531afa0a783b01bcb2aecc27bca2a7c2a4d796e1f7b3550fc6e32206",
+      "bodyTextPrefix": "PAYTON’S TRAINER CCHT Mastery",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

@@ -1,0 +1,1 @@
+import{r as e}from"./index-tRcgIBxW.js";import{t}from"./lock-CyazajS1.js";var n=e(),r=function(){return(0,n.jsx)(t,{})};export{r as component};
